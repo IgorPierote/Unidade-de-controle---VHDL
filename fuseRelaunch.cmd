@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/ise/unidade_controle_IAP/VHDL_TB_unidade_controle_IAP_isim_beh.exe" -prj "/home/ise/unidade_controle_IAP/VHDL_TB_unidade_controle_IAP_beh.prj" "work.VHDL_TB_unidade_controle_IAP" 

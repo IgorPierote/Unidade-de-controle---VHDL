@@ -1,0 +1,29 @@
+Command line:
+   VHDL_TB_unidade_controle_IAP_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  49668
+
+Mon Oct 20 23:22:07 2025
+
+
+ Elaboration Time: 0.04 sec
+
+ Current Memory Usage: 215.273 Meg
+
+ Total Signals          : 27
+ Total Nets             : 21
+ Total Signal Drivers   : 20
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 16
+ Total Traceable Variables  : 9
+ Total Scalar Nets and Variables : 382
+Total Line Count : 44
+
+ Total Simulation Time: 0.32 sec
+
+ Current Memory Usage: 292.872 Meg
+
+Mon Oct 20 23:30:33 2025
+

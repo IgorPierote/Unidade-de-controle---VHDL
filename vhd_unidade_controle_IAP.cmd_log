@@ -1,0 +1,5 @@
+xst -intstyle ise -ifn "/home/ise/unidade_controle_IAP/vhd_unidade_controle_IAP.xst" -ofn "/home/ise/unidade_controle_IAP/vhd_unidade_controle_IAP.syr" 
+xst -intstyle ise -ifn "/home/ise/unidade_controle_IAP/vhd_unidade_controle_IAP.xst" -ofn "/home/ise/unidade_controle_IAP/vhd_unidade_controle_IAP.syr" 
+xst -intstyle ise -ifn "/home/ise/unidade_controle_IAP/vhd_unidade_controle_IAP.xst" -ofn "/home/ise/unidade_controle_IAP/vhd_unidade_controle_IAP.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc7a100t-csg324-3 vhd_unidade_controle_IAP.ngc vhd_unidade_controle_IAP.ngd  
+map -intstyle ise -p xc7a100t-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -mt off -ir off -pr off -lc off -power off -o vhd_unidade_controle_IAP_map.ncd vhd_unidade_controle_IAP.ngd vhd_unidade_controle_IAP.pcf 
